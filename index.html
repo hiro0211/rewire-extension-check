@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Rewire 拡張機能の動作確認</title>
+  <style>
+    html, body { margin: 0; padding: 0; min-height: 100vh; }
+    body {
+      background: linear-gradient(180deg, #0A0A0F 0%, #1a1a3e 50%, #2d1b4e 100%);
+      background-attachment: fixed;
+      color: #E8E8ED;
+      font-family: -apple-system, system-ui, 'Hiragino Sans', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      text-align: center;
+      padding: 40px 24px;
+      max-width: 400px;
+    }
+    h1 { font-size: 24px; margin: 0 0 16px; color: #E8E8ED; }
+    p { color: #9CA0B5; line-height: 1.6; margin: 0 0 12px; }
+    .check {
+      font-size: 56px;
+      margin-bottom: 24px;
+      color: #8B5CF6;
+      text-shadow: 0 0 40px rgba(139, 92, 246, 0.5);
+    }
+    .subtle { font-size: 13px; color: #6B6B7B; margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="check">✓</div>
+    <h1>動作確認用ページ</h1>
+    <p>Rewire 拡張機能が有効なら、このページを開いた瞬間にアプリへ通知が届きます。</p>
+    <p>アプリに戻ってください。</p>
+    <p class="subtle">Rewire Safari Web Extension probe page</p>
+  </div>
+</body>
+</html>
